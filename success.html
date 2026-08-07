@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Provisional booking request sent — Telos Energy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Telos<span>&nbsp;Energy</span></a>
+  </div>
+</header>
+
+<main class="success-page">
+  <div class="wrap">
+    <div class="success-card">
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <h1>Provisional booking request sent</h1>
+      <p id="successGreeting">Thank you — we've received your request.</p>
+      <div class="success-date" id="successDateWrap" hidden>
+        <span>Your requested install date</span>
+        <b id="successDate"></b>
+      </div>
+      <p>Our team will contact you shortly. We'll ask for a couple of site photos, inspect them, and then confirm your install date and send your secure payment link.</p>
+      <p>No payment has been taken.</p>
+      <a class="btn" href="index.html">Return to homepage</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span><strong style="color:var(--ink)">Telos Energy Ltd</strong> · Covering most of England</span>
+    <span>450 Oldfield Lane North, Greenford, England, UB6 0GF</span>
+    <span>Company number <strong style="color:var(--ink)">14670042</strong> (England &amp; Wales)</span>
+    <span class="mono">REFCOM certified · F-gas compliant</span>
+    <span>© 2026 Telos Energy Ltd. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  try{
+    const saved = JSON.parse(sessionStorage.getItem('telosBookingConfirmation') || 'null');
+    if(!saved) return;
+    if(saved.firstName) document.getElementById('successGreeting').textContent = `Thank you, ${saved.firstName} — we've received your request.`;
+    if(saved.installDate){
+      document.getElementById('successDate').textContent = saved.installDate;
+      document.getElementById('successDateWrap').hidden = false;
+    }
+  }catch(error){
+    console.error('Could not load booking confirmation details:', error);
+  }
+})();
+</script>
+</body>
+</html>

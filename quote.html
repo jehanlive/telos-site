@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get your fixed price — Telos Energy</title>
+<meta name="description" content="Answer a few quick questions and get a fixed price for air conditioning installation in minutes. No home visit needed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Telos<span>&nbsp;Energy</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#packages">Packages</a>
+      <a href="index.html#pricing">What's included</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn small" href="#get-quote">Get my fixed price</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap quote-page" id="get-quote">
+    <a class="back-link" href="index.html">&larr; Back to homepage</a>
+    <div class="quote-page-head">
+      <span class="eyebrow" style="justify-content:center">Instant quote</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.6rem)">Get your fixed price</h1>
+      <p style="color:var(--ink-soft);font-size:1.05rem;max-width:34em;margin:0 auto">Answer a few quick questions — most people finish in about two minutes.</p>
+    </div>
+
+    <div class="quote-widget-outer">
+      <div class="quote-widget" id="quote-widget" aria-live="polite">
+        <div class="q-progress"><div class="q-progress-bar" id="qProgressBar"></div></div>
+        <div id="qSteps">
+
+          <!-- 1: property type -->
+          <div class="q-step active" data-step="1">
+            <h3>Which of these best describes your property?</h3>
+            <div class="q-options">
+              <button class="q-opt" data-field="property" data-value="detached">Detached</button>
+              <button class="q-opt" data-field="property" data-value="semi">Semi-detached</button>
+              <button class="q-opt" data-field="property" data-value="terraced">Terraced</button>
+              <button class="q-opt" data-field="property" data-value="flat">Flat</button>
+              <button class="q-opt" data-field="property" data-value="bungalow">Bungalow</button>
+              <button class="q-opt" data-field="property" data-value="commercial">Commercial or small office</button>
+            </div>
+          </div>
+
+          <!-- 2: outdoor unit placement -->
+          <div class="q-step" data-step="2">
+            <h3>Where do you want your outdoor unit to be fitted?</h3>
+            <p class="q-step-note">This is the unit that goes outside. For the best fit we usually recommend having it fitted on the same wall as the indoor unit and on the floor.</p>
+            <div class="q-options">
+              <button class="q-opt" data-field="outdoor" data-value="ground"><b>Ground level, or wall up to 2 m</b><span class="sub">Included</span></button>
+              <button class="q-opt" data-field="outdoor" data-value="gutter"><b>On a gutter or flat roof</b><span class="sub">+£95</span></button>
+              <button class="q-opt" data-field="outdoor" data-value="high"><b>Higher up — needs a tower</b><span class="sub">+£150</span></button>
+            </div>
+          </div>
+
+          <!-- 3: proximity to neighbouring property -->
+          <div class="q-step" data-step="3">
+            <h3>How close will the outdoor unit be to another property?</h3>
+            <div class="q-options">
+              <button class="q-opt" data-field="proximity" data-value="far"><b>More than 1.5 metres</b></button>
+              <button class="q-opt" data-field="proximity" data-value="close"><b>Less than 1.5 metres</b><span class="sub">You can still book — we'll just need a couple of photos to confirm before install day</span></button>
+            </div>
+          </div>
+
+          <!-- 4: number of rooms -->
+          <div class="q-step" data-step="4">
+            <h3>How many rooms would you like to have air conditioning?</h3>
+            <p class="q-step-note">Multi-room air conditioning installations are temporarily paused — we're currently taking bookings for single-room installs only.</p>
+            <div class="q-options">
+              <button class="q-opt" data-field="rooms" data-value="1">1 room</button>
+              <button class="q-opt" disabled><span>2 rooms</span><span class="paused-tag">Paused</span></button>
+              <button class="q-opt" disabled><span>3 or more rooms</span><span class="paused-tag">Paused</span></button>
+            </div>
+          </div>
+
+          <!-- 5: which room/area -->
+          <div class="q-step" data-step="5">
+            <h3>Which room or area do you want air conditioned?</h3>
+            <div class="q-options">
+              <button class="q-opt" data-field="roomType" data-value="bedroom">Bedroom</button>
+              <button class="q-opt" data-field="roomType" data-value="living">Living room / lounge</button>
+              <button class="q-opt" data-field="roomType" data-value="office">Home office / study</button>
+              <button class="q-opt" data-field="roomType" data-value="kitchen">Kitchen / diner</button>
+              <button class="q-opt" data-field="roomType" data-value="loft">Loft or attic room</button>
+              <button class="q-opt" data-field="roomType" data-value="conservatory">Conservatory</button>
+              <button class="q-opt" data-field="roomType" data-value="other">Other room</button>
+            </div>
+          </div>
+
+          <!-- 6: floor -->
+          <div class="q-step" data-step="6">
+            <h3>Which floor is the <span class="room-word">room</span> on?</h3>
+            <p class="q-step-note">Higher storeys will cost a bit more, as we'll need extra bits to install the outdoor unit. If you live on the 2nd or 3rd floor or higher we may need scaffolding.</p>
+            <div class="q-options">
+              <button class="q-opt" data-field="floor" data-value="ground"><b>Ground floor</b><span class="sub">Included</span></button>
+              <button class="q-opt" data-field="floor" data-value="first"><b>1st floor</b><span class="sub">Included</span></button>
+              <button class="q-opt" data-field="floor" data-value="second"><b>2nd floor</b><span class="sub">+£150</span></button>
+              <button class="q-opt" data-field="floor" data-value="third_plus"><b>3rd floor or higher</b><span class="sub">+£300</span></button>
+            </div>
+          </div>
+
+          <!-- 7: room size -->
+          <div class="q-step" data-step="7">
+            <h3>How large is the <span class="room-word">room</span> you want air conditioned?</h3>
+            <div class="q-options">
+              <button class="q-opt" data-field="size" data-value="up_to_16">Up to 16 m²</button>
+              <button class="q-opt" data-field="size" data-value="up_to_20">17–20 m²</button>
+              <button class="q-opt" data-field="size" data-value="up_to_28">21–28 m²</button>
+              <button class="q-opt" data-field="size" data-value="up_to_35">29–35 m²</button>
+              <button class="q-opt" data-field="size" data-value="up_to_40">36–40 m²</button>
+              <button class="q-opt" data-field="size" data-value="up_to_45">41–45 m²</button>
+              <button class="q-opt" data-field="size" data-value="up_to_50">46–50 m²</button>
+            </div>
+          </div>
+
+          <!-- 8: sunlight -->
+          <div class="q-step" data-step="8">
+            <h3>How much sunlight does the <span class="room-word">room</span> typically get in summer?</h3>
+            <p class="q-step-note">If it's a space that gets warm very quickly, like a conservatory or loft with lots of insulation, choose "Lots of sunlight".</p>
+            <div class="q-options">
+              <button class="q-opt" data-field="sunlight" data-value="not_much"><b>Not much sunlight</b><span class="sub">Included</span></button>
+              <button class="q-opt" data-field="sunlight" data-value="little"><b>A little bit of sunlight</b><span class="sub">Included</span></button>
+              <button class="q-opt" data-field="sunlight" data-value="lots"><b>Lots of sunlight</b><span class="sub">We'll recommend the next available system size</span></button>
+            </div>
+          </div>
+
+          <!-- 9: internal/external wall -->
+          <div class="q-step" data-step="9">
+            <h3>Will the AC internal unit in the <span class="room-word">room</span> back on to an outside wall?</h3>
+            <p class="q-step-note">It's recommended to choose a wall that faces the outside of your building, but if that's not possible we will need to add some trunking to conceal the pipework.</p>
+            <div class="q-options">
+              <button class="q-opt" data-field="wallSide" data-value="external"><b>External wall</b><span class="sub">A wall that faces outside — included</span></button>
+              <button class="q-opt" data-field="wallSide" data-value="internal"><b>Internal wall</b><span class="sub">A wall that has another room on the other side — +£85</span></button>
+            </div>
+          </div>
+
+          <!-- 10: pipe run -->
+          <div class="q-step" data-step="10">
+            <h3>How far away will the outdoor unit be from the indoor unit in your room?</h3>
+            <div class="q-options">
+              <button class="q-opt" data-field="pipe" data-value="short"><b>Up to 3 metres</b><span class="sub">Included</span></button>
+              <button class="q-opt" data-field="pipe" data-value="medium"><b>4–6 metres</b><span class="sub">+£135</span></button>
+              <button class="q-opt" data-field="pipe" data-value="long"><b>7–10 metres</b><span class="sub">+£315</span></button>
+            </div>
+          </div>
+
+          <!-- 11: fixed price reveal -->
+          <div class="q-step" data-step="11">
+            <h3 id="qPriceHeading">Your fixed price options</h3>
+            <div id="qQuoteOptions"></div>
+            <div id="qManualSurvey" hidden>
+              <p class="q-step-note" style="margin-top:0">This room needs a manual survey so we can calculate the required system capacity safely. Please contact us directly and we'll arrange this with you.</p>
+            </div>
+
+            <h4 class="q-subhead" id="qBreakdownHeading">Shared installation extras</h4>
+            <div class="q-breakdown" id="qBreakdown"></div>
+
+            <button class="btn q-continue-btn" id="qPriceContinue">Continue to request a provisional booking</button>
+            <p class="q-fine" id="qPriceFine">This is a genuine fixed price. No payment is taken when you submit your request.</p>
+          </div>
+
+          <!-- 12: postcode -->
+          <div class="q-step" data-step="12">
+            <h3>Please enter the postcode of the property where we will be installing your new air conditioning</h3>
+            <div id="qPostcodeForm">
+              <input type="text" class="q-postcode-input" id="qPostcodeInput" placeholder="e.g. RG1 1AA" autocapitalize="characters">
+              <button class="btn q-continue-btn" id="qPostcodeContinue">Continue</button>
+            </div>
+            <div id="qNotCovered" hidden>
+              <p class="q-step-note" style="margin-top:0">We're sorry — we don't currently cover your area due to high demand. We're expanding across England all the time, so please check back soon.</p>
+              <button class="btn ghost q-continue-btn" id="qPostcodeRetry">Try a different postcode</button>
+            </div>
+          </div>
+
+          <!-- 13: installation address -->
+          <div class="q-step" data-step="13">
+            <h3>Where are we visiting?</h3>
+            <p class="q-step-note">Installation address</p>
+            <div class="q-contact">
+              <input type="text" class="q-postcode-input" id="qAddrLine1" placeholder="Address line 1">
+              <input type="text" class="q-postcode-input" id="qAddrLine2" placeholder="Address line 2 (optional)">
+              <input type="text" class="q-postcode-input" id="qAddrTown" placeholder="Town / city">
+              <button class="btn q-continue-btn" id="qAddressManualContinue">Continue</button>
+            </div>
+          </div>
+
+          <!-- 14: rental property? -->
+          <div class="q-step" data-step="14">
+            <h3>Is this a rental property?</h3>
+            <div class="q-options">
+              <button class="q-opt" data-field="rental" data-value="yes">Yes, this is a rental property</button>
+              <button class="q-opt" data-field="rental" data-value="no">No, I'm the homeowner</button>
+            </div>
+            <div class="q-contact" id="qLandlordForm" hidden>
+              <p class="q-step-note" style="margin-top:0">Add the landlord address below so we have the correct address to include on the building control certificate.</p>
+              <input type="text" class="q-postcode-input" id="qLandlordAddress" placeholder="Landlord address">
+              <button class="btn q-continue-btn" id="qLandlordContinue">Continue</button>
+            </div>
+          </div>
+
+          <!-- 15: your details -->
+          <div class="q-step" data-step="15">
+            <h3>Your details</h3>
+            <div class="q-contact">
+              <input type="text" id="qFirstName" placeholder="First name" required>
+              <input type="text" id="qLastName" placeholder="Last name" required>
+              <input type="email" id="qEmail" placeholder="Email" required>
+              <input type="tel" id="qMobile" placeholder="Mobile number" required>
+              <button class="btn q-continue-btn" id="qDetailsContinue">Continue</button>
+            </div>
+          </div>
+
+          <!-- 16: payment preference -->
+          <div class="q-step" data-step="16">
+            <h3>Once we've approved your site photos, how would you prefer to pay?</h3>
+            <p class="q-step-note">We'll ask for a couple of site photos, inspect them, and then confirm your install date and send your payment link.</p>
+            <div class="q-options">
+              <button class="q-opt" data-field="payment" data-value="full"><b>Pay in full by card after approval</b><span class="sub">We'll email you a secure payment link after checking your photos</span></button>
+              <button class="q-opt" data-field="payment" data-value="deposit"><b>Pay a 20% deposit after approval</b><span class="sub">We'll send the card payment link after checking your photos; the remaining 80% is due on completion</span></button>
+            </div>
+          </div>
+
+          <!-- 17: provisional booking request -->
+          <div class="q-step" data-step="17">
+            <h3>Request a provisional install date</h3>
+            <div class="q-bd-row" style="border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:10px 0;margin-bottom:4px">
+              <div class="q-bd-main"><span>Your fixed price options</span><b id="qRecapPrice"></b></div>
+            </div>
+
+            <h4 class="q-subhead">Choose your install date</h4>
+            <div class="q-calendar">
+              <div class="q-cal-nav">
+                <button type="button" id="qCalPrev" aria-label="Previous month">&larr;</button>
+                <span class="q-cal-month" id="qCalMonthLabel"></span>
+                <button type="button" id="qCalNext" aria-label="Next month">&rarr;</button>
+              </div>
+              <div class="q-cal-grid" id="qCalGrid"></div>
+              <p class="q-cal-selected-label" id="qCalSelectedLabel"></p>
+            </div>
+
+            <div id="qBookingForm">
+              <button class="btn q-book-btn" id="qBookBtn">Request provisional booking</button>
+              <p class="q-fine" id="qPaymentFine">No payment now · We'll inspect your site photos before confirming the booking and sending a payment link</p>
+            </div>
+            <div id="qBookingConfirm" hidden>
+              <p class="q-step-note" style="margin-top:0">Thanks, <span id="qConfirmName"></span> — your provisional booking request has been received. We'll ask for a couple of site photos, inspect them, and then confirm your install date and send your payment link.</p>
+            </div>
+            <button class="q-restart" id="qRestart">Start again</button>
+          </div>
+
+        </div>
+        <div class="q-nav" id="qNavRow">
+          <button class="q-back" id="qBack" disabled>&larr; Back</button>
+          <span class="q-step-label" id="qStepLabel">Step 1 of 17</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span><strong style="color:var(--ink)">Telos Energy Ltd</strong> · Covering most of England</span>
+    <span>450 Oldfield Lane North, Greenford, England, UB6 0GF</span>
+    <span>Company number <strong style="color:var(--ink)">14670042</strong> (England &amp; Wales)</span>
+    <span class="mono">REFCOM certified · F-gas compliant</span>
+    <span>© 2026 Telos Energy Ltd. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const LABOUR_COST = 1200;
+  const CAPACITY_BY_SIZE = {
+    up_to_16: 0,
+    up_to_20: 1,
+    up_to_28: 2,
+    up_to_35: 3,
+    up_to_40: 4,
+    up_to_45: 5,
+    up_to_50: 6
+  };
+  const CAPACITIES = ['2.0', '2.5', '3.5', '4.2', '5.0', '6.0', '7.1'];
+  const SYSTEMS_BY_CAPACITY = {
+    '2.0': [
+      { range: 'Comfort', brand: 'Samsung', model: 'Samsung A++ 9000 BTU 2.5kW', capacity: '2.5', equipmentCost: 499 },
+      { range: 'Premium', brand: 'Daikin', model: 'Daikin Sensira R32 2.0kW', capacity: '2.0', equipmentCost: 596 }
+    ],
+    '2.5': [
+      { range: 'Comfort', brand: 'Samsung', model: 'Samsung A++ 9000 BTU 2.5kW', equipmentCost: 499 },
+      { range: 'Premium', brand: 'Daikin', model: 'Daikin Sensira R32 2.5kW', equipmentCost: 607 }
+    ],
+    '3.5': [
+      { range: 'Comfort', brand: 'Samsung', model: 'Samsung A++ 12000 BTU 3.5kW', equipmentCost: 599 },
+      { range: 'Premium', brand: 'Daikin', model: 'Daikin Sensira R32 3.5kW', equipmentCost: 704 }
+    ],
+    '4.2': [{ range: 'Premium', brand: 'Daikin', model: 'Daikin Sensira R32 4.2kW', equipmentCost: 810 }],
+    '5.0': [{ range: 'Premium', brand: 'Daikin', model: 'Daikin Sensira 5.0kW', equipmentCost: 1078 }],
+    '6.0': [{ range: 'Premium', brand: 'Daikin', model: 'Daikin Sensira 6.0kW', equipmentCost: 1078 }],
+    '7.1': [{ range: 'Premium', brand: 'Daikin', model: 'Daikin Sensira R32 7.1kW', equipmentCost: 1378 }]
+  };
+  const OUTDOOR_EXTRA = { ground: 0, gutter: 95, high: 150 };
+  const FLOOR_EXTRA = { ground: 0, first: 0, second: 150, third_plus: 300 };
+  const WALLSIDE_EXTRA = { external: 0, internal: 85 };
+  const PIPE_EXTRA = { short: 0, medium: 135, long: 315 };
+
+  const SIZE_LABEL = {
+    up_to_16: 'Up to 16 m²', up_to_20: '17–20 m²', up_to_28: '21–28 m²',
+    up_to_35: '29–35 m²', up_to_40: '36–40 m²', up_to_45: '41–45 m²',
+    up_to_50: '46–50 m²'
+  };
+  const PROPERTY_LABEL = { detached: 'Detached', semi: 'Semi-detached', terraced: 'Terraced', flat: 'Flat', bungalow: 'Bungalow', commercial: 'Commercial or small office' };
+  const OUTDOOR_LABEL = { ground: 'Ground level / wall up to 2 m', gutter: 'Gutter or flat roof', high: 'High-level access / tower' };
+  const PROXIMITY_LABEL = { far: 'More than 1.5 m from neighbouring property', close: 'Less than 1.5 m from neighbouring property (to confirm with photos)' };
+  const ROOM_TYPE_LABEL = { bedroom: 'Bedroom', living: 'Living room / lounge', office: 'Home office / study', kitchen: 'Kitchen / diner', loft: 'Loft or attic room', conservatory: 'Conservatory', other: 'Other room' };
+  const ROOM_WORD = { bedroom: 'bedroom', living: 'living room', office: 'home office', kitchen: 'kitchen/diner', loft: 'loft room', conservatory: 'conservatory', other: 'room' };
+  const FLOOR_LABEL = { ground: 'Ground floor', first: '1st floor', second: '2nd floor', third_plus: '3rd floor or higher' };
+  const SUNLIGHT_LABEL = { not_much: 'Not much sunlight', little: 'A little bit of sunlight', lots: 'Lots of sunlight' };
+  const WALLSIDE_LABEL = { external: 'External wall', internal: 'Internal wall (needs trunking)' };
+  const PAYMENT_LABEL = { full: 'Pay in full by card after site approval', deposit: 'Pay 20% deposit after site approval, remaining 80% on completion' };
+  const PIPE_LABEL = { short: 'Up to 3 metres', medium: '4–6 metres', long: '7–10 metres' };
+
+  // Postcode area codes (outward code letters) within the counties we currently cover:
+  // Greater London, Surrey, Berkshire, Buckinghamshire, Hertfordshire, Oxfordshire,
+  // Essex, Hampshire, West Sussex, Bedfordshire, East Sussex, Cambridgeshire.
+  const COVERED_AREAS = [
+    'E','EC','N','NW','SE','SW','W','WC','BR','CR','DA','EN','HA','IG','KT','RM','SM','TW','UB',
+    'GU','RH','RG','SL','HP','MK','AL','SG','WD','OX','CM','CO','SS','SO','PO','BN','LU','TN','CB','PE'
+  ];
+  function isPostcodeCovered(postcode){
+    const match = postcode.trim().toUpperCase().match(/^[A-Z]+/);
+    return !!match && COVERED_AREAS.includes(match[0]);
+  }
+
+  // ---------- install date calendar ----------
+  // Deploy google-apps-script/Code.gs as a web app, then paste its /exec URL here.
+  const CALENDAR_API_URL = 'https://script.google.com/macros/s/AKfycbxVc5-FzddBPhLLwlzmk-G5Xlszl0V2qr6zJXZMEdXfQ2fwmH3m96cG2wemS2DvElNCEQ/exec';
+  const CAL_TODAY = new Date();
+  CAL_TODAY.setHours(0, 0, 0, 0);
+  const CAL_MIN = new Date(CAL_TODAY);
+  CAL_MIN.setDate(CAL_MIN.getDate() + 5); // Today plus the next four calendar days are blocked.
+  const CAL_MAX = new Date(CAL_TODAY);
+  CAL_MAX.setDate(CAL_MAX.getDate() + 364);
+  const DOW_LABELS = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+
+  function ymd(date){
+    return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
+  }
+
+  let unavailableDates = new Set();
+  let availabilityStatus = 'idle';
+  let availabilityLoadedAt = 0;
+
+  function isDateAvailable(date){
+    if(date < CAL_MIN || date > CAL_MAX) return false;
+    return availabilityStatus === 'ready' && !unavailableDates.has(ymd(date));
+  }
+
+  const TOTAL_STEPS = 17;
+  const state = {
+    property:null, outdoor:null, proximity:null, rooms:null, roomType:null,
+    floor:null, size:null, sunlight:null, wallSide:null, pipe:null,
+    postcode:null, address:null, rental:null, landlordAddress:null,
+    firstName:null, lastName:null, email:null, mobile:null,
+    payment:null, installDate:null
+  };
+  let current = 1;
+  let optionAdvancePending = false;
+  let calViewYear = CAL_MIN.getFullYear();
+  let calViewMonth = CAL_MIN.getMonth();
+
+  const stepsEl = document.getElementById('qSteps');
+  const progressBar = document.getElementById('qProgressBar');
+  const backBtn = document.getElementById('qBack');
+  const stepLabel = document.getElementById('qStepLabel');
+  const stepNodes = stepsEl.querySelectorAll('.q-step');
+  const postcodeInput = document.getElementById('qPostcodeInput');
+  const postcodeForm = document.getElementById('qPostcodeForm');
+  const notCovered = document.getElementById('qNotCovered');
+  const calGrid = document.getElementById('qCalGrid');
+  const calMonthLabel = document.getElementById('qCalMonthLabel');
+  const calSelectedLabel = document.getElementById('qCalSelectedLabel');
+  const calPrevBtn = document.getElementById('qCalPrev');
+  const calNextBtn = document.getElementById('qCalNext');
+
+  async function loadCalendarAvailability(force){
+    if(availabilityStatus === 'loading') return;
+    if(!force && availabilityStatus === 'ready' && Date.now() - availabilityLoadedAt < 60000) return;
+    if(CALENDAR_API_URL.startsWith('REPLACE_WITH_')){
+      availabilityStatus = 'error';
+      renderCalendar();
+      return;
+    }
+
+    availabilityStatus = 'loading';
+    renderCalendar();
+    try{
+      const url = new URL(CALENDAR_API_URL);
+      url.searchParams.set('action', 'availability');
+      url.searchParams.set('start', ymd(CAL_MIN));
+      url.searchParams.set('end', ymd(CAL_MAX));
+      const response = await fetch(url.toString(), { method: 'GET', cache: 'no-store' });
+      const data = await response.json();
+      if(!response.ok || !data.success || !Array.isArray(data.unavailableDates)){
+        throw new Error(data.message || 'Could not load calendar availability');
+      }
+      unavailableDates = new Set(data.unavailableDates);
+      availabilityStatus = 'ready';
+      availabilityLoadedAt = Date.now();
+      if(state.installDate && unavailableDates.has(ymd(state.installDate))) state.installDate = null;
+    }catch(err){
+      console.error('Calendar availability error:', err);
+      availabilityStatus = 'error';
+    }
+    renderCalendar();
+  }
+
+  function renderCalendar(){
+    calMonthLabel.textContent = new Date(calViewYear, calViewMonth, 1)
+      .toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+    calPrevBtn.disabled = (calViewYear === CAL_MIN.getFullYear() && calViewMonth === CAL_MIN.getMonth());
+    calNextBtn.disabled = (calViewYear === CAL_MAX.getFullYear() && calViewMonth === CAL_MAX.getMonth());
+
+    const firstOfMonth = new Date(calViewYear, calViewMonth, 1);
+    const daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
+    const leadingBlanks = (firstOfMonth.getDay() + 6) % 7; // Monday-first grid
+
+    let html = DOW_LABELS.map(d => `<div class="q-cal-dow">${d}</div>`).join('');
+    for(let i = 0; i < leadingBlanks; i++) html += '<div class="q-cal-day empty"></div>';
+    for(let d = 1; d <= daysInMonth; d++){
+      const date = new Date(calViewYear, calViewMonth, d);
+      const available = isDateAvailable(date);
+      const isSelected = state.installDate && ymd(state.installDate) === ymd(date);
+      const cls = ['q-cal-day', available ? 'available' : 'unavailable', isSelected ? 'selected' : ''].join(' ').trim();
+      html += `<button type="button" class="${cls}" data-date="${ymd(date)}" ${available ? '' : 'disabled'}>${d}</button>`;
+    }
+    calGrid.innerHTML = html;
+
+    if(availabilityStatus === 'loading'){
+      calSelectedLabel.textContent = 'Checking live availability…';
+    }else if(availabilityStatus === 'error'){
+      calSelectedLabel.textContent = 'Live availability is temporarily unavailable. Please try again shortly.';
+    }else if(state.installDate){
+      calSelectedLabel.innerHTML = `Provisional install date: <b>${state.installDate.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</b>`;
+    }else{
+      calSelectedLabel.textContent = 'Choose any available date with at least five calendar days’ notice, including weekends.';
+    }
+  }
+
+  calGrid.addEventListener('click', function(e){
+    const cell = e.target.closest('.q-cal-day.available');
+    if(!cell) return;
+    const [y, m, d] = cell.dataset.date.split('-').map(Number);
+    state.installDate = new Date(y, m - 1, d);
+    renderCalendar();
+  });
+  calPrevBtn.addEventListener('click', function(){
+    calViewMonth--;
+    if(calViewMonth < 0){ calViewMonth = 11; calViewYear--; }
+    renderCalendar();
+  });
+  calNextBtn.addEventListener('click', function(){
+    calViewMonth++;
+    if(calViewMonth > 11){ calViewMonth = 0; calViewYear++; }
+    renderCalendar();
+  });
+
+  function updateRoomWord(){
+    const word = ROOM_WORD[state.roomType] || 'room';
+    document.querySelectorAll('.room-word').forEach(el => el.textContent = word);
+  }
+
+  function showStep(n){
+    stepNodes.forEach(el => el.classList.toggle('active', parseInt(el.dataset.step) === n));
+    progressBar.style.width = (n / TOTAL_STEPS * 100) + '%';
+    backBtn.disabled = n === 1;
+    stepLabel.textContent = n <= TOTAL_STEPS ? `Step ${n} of ${TOTAL_STEPS}` : '';
+    if(n === 11) renderPriceReveal();
+    if(n === 12) postcodeInput.focus();
+    if(n === 15) document.getElementById('qFirstName').focus();
+    if(n === TOTAL_STEPS) renderBooking();
+  }
+
+  document.getElementById('qPriceContinue').addEventListener('click', function(){
+    current = Math.min(current + 1, TOTAL_STEPS);
+    showStep(current);
+  });
+
+  document.getElementById('qPostcodeContinue').addEventListener('click', function(){
+    const val = postcodeInput.value.trim();
+    if(!val){
+      alert('Please enter your postcode so we can confirm the install area.');
+      return;
+    }
+    if(!isPostcodeCovered(val)){
+      postcodeForm.hidden = true;
+      notCovered.hidden = false;
+      return;
+    }
+    state.postcode = val;
+    current = Math.min(current + 1, TOTAL_STEPS);
+    showStep(current);
+  });
+  postcodeInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter') document.getElementById('qPostcodeContinue').click();
+  });
+  document.getElementById('qPostcodeRetry').addEventListener('click', function(){
+    notCovered.hidden = true;
+    postcodeForm.hidden = false;
+    postcodeInput.value = '';
+    postcodeInput.focus();
+  });
+
+  document.getElementById('qAddressManualContinue').addEventListener('click', function(){
+    const line1 = document.getElementById('qAddrLine1').value.trim();
+    const line2 = document.getElementById('qAddrLine2').value.trim();
+    const town = document.getElementById('qAddrTown').value.trim();
+    if(!line1 || !town){
+      alert('Please add at least the address line and town/city.');
+      return;
+    }
+    state.address = [line1, line2, town, state.postcode].filter(Boolean).join(', ');
+    current = Math.min(current + 1, TOTAL_STEPS);
+    showStep(current);
+  });
+
+  document.getElementById('qLandlordContinue').addEventListener('click', function(){
+    const addr = document.getElementById('qLandlordAddress').value.trim();
+    if(!addr){
+      alert('Please add the landlord address.');
+      return;
+    }
+    state.landlordAddress = addr;
+    current = Math.min(current + 1, TOTAL_STEPS);
+    showStep(current);
+  });
+
+  document.getElementById('qDetailsContinue').addEventListener('click', function(){
+    const firstName = document.getElementById('qFirstName').value.trim();
+    const lastName = document.getElementById('qLastName').value.trim();
+    const email = document.getElementById('qEmail').value.trim();
+    const mobile = document.getElementById('qMobile').value.trim();
+    if(!firstName || !lastName || !email || !mobile){
+      alert('Please fill in your first name, last name, email and mobile number.');
+      return;
+    }
+    state.firstName = firstName;
+    state.lastName = lastName;
+    state.email = email;
+    state.mobile = mobile;
+    current = Math.min(current + 1, TOTAL_STEPS);
+    showStep(current);
+  });
+
+  stepsEl.addEventListener('click', function(e){
+    const opt = e.target.closest('.q-opt');
+    if(!opt || opt.disabled || optionAdvancePending) return;
+    const field = opt.dataset.field;
+    if(!field) return;
+    const value = opt.dataset.value;
+    state[field] = value;
+    if(field === 'roomType') updateRoomWord();
+    opt.parentElement.querySelectorAll('.q-opt').forEach(o => o.classList.toggle('selected', o === opt));
+    if(field === 'rental'){
+      document.getElementById('qLandlordForm').hidden = (value !== 'yes');
+      if(value === 'yes'){
+        document.getElementById('qLandlordAddress').focus();
+        return;
+      }
+    }
+    optionAdvancePending = true;
+    setTimeout(() => {
+      current = Math.min(current + 1, TOTAL_STEPS);
+      showStep(current);
+      optionAdvancePending = false;
+    }, 180);
+  });
+
+  backBtn.addEventListener('click', function(){
+    current = Math.max(current - 1, 1);
+    showStep(current);
+  });
+
+  document.getElementById('qRestart').addEventListener('click', function(){
+    optionAdvancePending = false;
+    Object.keys(state).forEach(k => state[k] = null);
+    stepsEl.querySelectorAll('.q-opt.selected').forEach(o => o.classList.remove('selected'));
+    postcodeInput.value = '';
+    notCovered.hidden = true;
+    postcodeForm.hidden = false;
+    document.getElementById('qAddrLine1').value = '';
+    document.getElementById('qAddrLine2').value = '';
+    document.getElementById('qAddrTown').value = '';
+    document.getElementById('qLandlordAddress').value = '';
+    document.getElementById('qLandlordForm').hidden = true;
+    document.getElementById('qBookingForm').hidden = false;
+    document.getElementById('qBookingConfirm').hidden = true;
+    const bookBtn = document.getElementById('qBookBtn');
+    bookBtn.disabled = false;
+    bookBtn.textContent = 'Request provisional booking';
+    document.getElementById('qFirstName').value = '';
+    document.getElementById('qLastName').value = '';
+    document.getElementById('qEmail').value = '';
+    document.getElementById('qMobile').value = '';
+    calViewYear = CAL_MIN.getFullYear();
+    calViewMonth = CAL_MIN.getMonth();
+    updateRoomWord();
+    current = 1;
+    showStep(current);
+  });
+
+  function computePrice(){
+    const outdoorExtra = OUTDOOR_EXTRA[state.outdoor] || 0;
+    const floorExtra = FLOOR_EXTRA[state.floor] || 0;
+    const wallExtra = WALLSIDE_EXTRA[state.wallSide] || 0;
+    const pipeExtra = PIPE_EXTRA[state.pipe] || 0;
+    const extrasTotal = outdoorExtra + floorExtra + wallExtra + pipeExtra;
+    const baseCapacityIndex = CAPACITY_BY_SIZE[state.size];
+    const sunlightUpgrade = state.sunlight === 'lots';
+    const capacityIndex = baseCapacityIndex === undefined ? -1 : baseCapacityIndex + (sunlightUpgrade ? 1 : 0);
+    const manualSurvey = capacityIndex < 0 || capacityIndex >= CAPACITIES.length;
+    const capacity = manualSurvey ? null : CAPACITIES[capacityIndex];
+    const options = manualSurvey ? [] : SYSTEMS_BY_CAPACITY[capacity].map(system => {
+      const installedUnitCost = system.equipmentCost + LABOUR_COST;
+      return { ...system, capacity: system.capacity || capacity, installedUnitCost, total: installedUnitCost + extrasTotal };
+    });
+    return {
+      size: state.size,
+      sunlightUpgrade,
+      baseCapacity: baseCapacityIndex === undefined ? null : CAPACITIES[baseCapacityIndex],
+      capacity,
+      manualSurvey,
+      options,
+      outdoorExtra,
+      floorExtra,
+      wallExtra,
+      pipeExtra,
+      extrasTotal
+    };
+  }
+
+  function gbp(n){
+    return '£' + n.toLocaleString('en-GB', {
+      minimumFractionDigits: Number.isInteger(n) ? 0 : 2,
+      maximumFractionDigits: 2
+    });
+  }
+
+  function quotePriceText(result){
+    return result.options.map(option => `${option.brand} ${option.capacity}kW: ${gbp(option.total)}`).join(' · ');
+  }
+
+  function depositPriceText(result){
+    return result.options.map(option => `${option.brand}: ${gbp(option.total * 0.2)} deposit, ${gbp(option.total * 0.8)} balance`).join(' · ');
+  }
+
+  function renderPriceReveal(){
+    const r = computePrice();
+    const quoteOptions = document.getElementById('qQuoteOptions');
+    const manualSurvey = document.getElementById('qManualSurvey');
+    const priceHeading = document.getElementById('qPriceHeading');
+    const priceFine = document.getElementById('qPriceFine');
+    const breakdownHeading = document.getElementById('qBreakdownHeading');
+    const breakdown = document.getElementById('qBreakdown');
+    const continueBtn = document.getElementById('qPriceContinue');
+
+    if(r.manualSurvey){
+      priceHeading.textContent = 'Manual survey required';
+      quoteOptions.innerHTML = '';
+      manualSurvey.hidden = false;
+      breakdownHeading.hidden = true;
+      breakdown.hidden = true;
+      continueBtn.hidden = true;
+      priceFine.hidden = true;
+      return;
+    }
+
+    priceHeading.textContent = r.options.length > 1 ? 'Your fixed price options' : 'Your fixed price';
+    manualSurvey.hidden = true;
+    breakdownHeading.hidden = false;
+    breakdown.hidden = false;
+    continueBtn.hidden = false;
+    priceFine.hidden = false;
+
+    quoteOptions.innerHTML = r.options.map(option => `
+      <div class="q-quote-card">
+        <span class="q-quote-range">${option.range} option</span>
+        <img class="q-quote-brand-logo" src="assets/${option.brand === 'Samsung' ? 'samsung-logo.png' : 'daikin-logo.svg'}" alt="${option.brand}">
+        <h4>${option.model}</h4>
+        <div class="q-price">${gbp(option.total)}</div>
+        <p class="q-quote-vat">Fixed price, fitted and inc. VAT</p>
+        <div class="q-system-design">
+          <div class="q-bd-row"><div class="q-bd-main"><span>System capacity</span><b>${option.capacity}kW</b></div></div>
+          <div class="q-bd-row"><div class="q-bd-main"><span>Installed Unit Cost</span><b>${gbp(option.installedUnitCost)}</b></div></div>
+          <div class="q-bd-row"><div class="q-bd-main"><span>Installation extras</span><b>${r.extrasTotal ? '+' + gbp(r.extrasTotal) : 'Included'}</b></div></div>
+        </div>
+      </div>
+    `).join('');
+
+    const lines = [
+      ...(r.sunlightUpgrade ? [{ label: `Capacity upgrade for lots of sunlight (${r.baseCapacity}kW to ${r.capacity}kW)`, value: 'Included in unit price' }] : []),
+      { label: 'Trunking', value: 'Included', desc: 'White trunking included to conceal external pipework and wiring for a neat, secure finish' },
+      { label: 'REFCOM installation', value: 'Included' },
+      { label: 'Wall mounting brackets', value: 'Included' }
+    ];
+    if(r.outdoorExtra) lines.push({ label: 'Outdoor unit access', value: '+' + gbp(r.outdoorExtra) });
+    if(r.floorExtra) lines.push({ label: 'Higher floor — extra bracket / scaffold', value: '+' + gbp(r.floorExtra) });
+    if(r.wallExtra) lines.push({ label: 'Extra internal trunking (indoor unit on an internal wall)', value: '+' + gbp(r.wallExtra) });
+    if(r.pipeExtra) lines.push({ label: 'Extra pipe run', value: '+' + gbp(r.pipeExtra) });
+
+    breakdown.innerHTML = lines.map(l => `
+      <div class="q-bd-row">
+        <div class="q-bd-main"><span>${l.label}</span><b>${l.value}</b></div>
+        ${l.desc ? `<p class="q-bd-desc">${l.desc}</p>` : ''}
+      </div>
+    `).join('');
+  }
+
+  function renderBooking(){
+    renderCalendar();
+    loadCalendarAvailability(false);
+    const r = computePrice();
+    document.getElementById('qRecapPrice').textContent = quotePriceText(r);
+    document.getElementById('qPaymentFine').textContent = state.payment === 'full'
+      ? `No payment now · After we approve your site photos and confirm your chosen system, we'll send a secure link to pay in full`
+      : `No payment now · After approval: ${depositPriceText(r)} due on completion`;
+  }
+
+  const WEB3FORMS_ACCESS_KEY = 'c8c7b47a-56bf-4b72-a4fa-fbda90b5def6';
+
+  async function reserveCalendarDate(summary){
+    if(CALENDAR_API_URL.startsWith('REPLACE_WITH_')){
+      throw new Error('The Google Calendar connection has not been configured yet.');
+    }
+    const r = computePrice();
+    const response = await fetch(CALENDAR_API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({
+        action: 'reserve',
+        date: ymd(state.installDate),
+        name: `${state.firstName} ${state.lastName}`,
+        email: state.email,
+        mobile: state.mobile,
+        postcode: state.postcode,
+        address: state.address,
+        paymentPreference: PAYMENT_LABEL[state.payment],
+        total: quotePriceText(r),
+        summary
+      })
+    });
+    const data = await response.json();
+    if(!response.ok || !data.success){
+      const err = new Error(data.message || 'Could not reserve that date');
+      err.code = data.code;
+      throw err;
+    }
+  }
+
+  document.getElementById('qBookBtn').addEventListener('click', async function(){
+    if(!state.installDate){
+      alert('Please choose your install date from the calendar.');
+      return;
+    }
+    if(!state.firstName || !state.lastName || !state.email || !state.mobile){
+      alert('Please go back and fill in your details so we can process your provisional booking request.');
+      return;
+    }
+    const r = computePrice();
+    const summary = [
+      `Property: ${PROPERTY_LABEL[state.property]}`,
+      `Outdoor unit: ${OUTDOOR_LABEL[state.outdoor]}`,
+      `Proximity to neighbour: ${PROXIMITY_LABEL[state.proximity]}`,
+      `Rooms: 1`,
+      `Room: ${ROOM_TYPE_LABEL[state.roomType]}`,
+      `Floor: ${FLOOR_LABEL[state.floor]}`,
+      `Room size: ${SIZE_LABEL[state.size]}`,
+      `Sunlight: ${SUNLIGHT_LABEL[state.sunlight]}`,
+      `Indoor unit wall: ${WALLSIDE_LABEL[state.wallSide]}`,
+      `Pipe run: ${PIPE_LABEL[state.pipe]}`,
+      `Recommended capacity: ${r.capacity}kW${r.sunlightUpgrade ? ` (upgraded from ${r.baseCapacity}kW due to lots of sunlight)` : ''}`,
+      ...r.options.map(option => `${option.range} quote: ${option.model} — Installed Unit Cost ${gbp(option.installedUnitCost)}; fixed price with extras ${gbp(option.total)}; 20% deposit ${gbp(option.total * 0.2)}; completion balance ${gbp(option.total * 0.8)}`),
+      `Postcode: ${state.postcode}`,
+      `Installation address: ${state.address}`,
+      `Rental property: ${state.rental === 'yes' ? 'Yes' : 'No'}`,
+      state.rental === 'yes' ? `Landlord address: ${state.landlordAddress}` : null,
+      `Payment preference: ${PAYMENT_LABEL[state.payment]}`,
+      `Install date: ${state.installDate.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`
+    ].filter(Boolean).join('\n');
+
+    const btn = this;
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    try{
+      await reserveCalendarDate(summary);
+
+      // The calendar event is the source of truth. Web3Forms provides a second
+      // email notification, but an email outage must not lose the reservation.
+      try{
+        const emailResponse = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_ACCESS_KEY,
+            subject: `New provisional AC booking request — ${state.firstName} ${state.lastName}`,
+            from_name: 'Telos Energy website',
+            name: `${state.firstName} ${state.lastName}`,
+            email: state.email,
+            mobile: state.mobile,
+            message: summary
+          })
+        });
+        const emailData = await emailResponse.json();
+        if(!emailData.success) console.error('Booking email notification failed:', emailData.message);
+      }catch(emailError){
+        console.error('Booking email notification failed:', emailError);
+      }
+
+      document.getElementById('qConfirmName').textContent = state.firstName;
+      document.getElementById('qBookingForm').hidden = true;
+      document.getElementById('qBookingConfirm').hidden = false;
+      unavailableDates.add(ymd(state.installDate));
+      try{
+        sessionStorage.setItem('telosBookingConfirmation', JSON.stringify({
+          firstName: state.firstName,
+          installDate: state.installDate.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+        }));
+      }catch(storageError){
+        console.error('Could not save booking confirmation details:', storageError);
+      }
+      window.location.assign('success.html');
+    }catch(err){
+      btn.disabled = false;
+      btn.textContent = 'Request provisional booking';
+      if(err.code === 'date_unavailable'){
+        state.installDate = null;
+        availabilityStatus = 'idle';
+        await loadCalendarAvailability(true);
+        alert('Sorry, that date has just been taken. Please choose another available date.');
+      }else{
+        alert('Sorry, something went wrong sending your booking request (' + err.message + '). Please try again or contact us directly.');
+      }
+    }
+  });
+
+  updateRoomWord();
+  showStep(current);
+})();
+</script>
+</body>
+</html>
